@@ -1,0 +1,162 @@
+/* Reseta estilos padrão */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a24;
+    /* Fundo escuro estilo Geek/Quadrinhos */
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Header */
+.header-principal {
+    background-color: #121218;
+    color: #ffcc00;
+    /* Amarelo vibrante tipo logotipo de HQs */
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #e63946;
+    /* Borda vermelha chamativa */
+}
+
+.logo {
+    width: 70px;
+    height: auto;
+}
+
+/* Seletor Descendente: Estiliza ul e a dentro do menu-navegacao */
+.menu-navegacao ul {
+    list-style: none;
+    margin-top: 15px;
+    padding: 0;
+}
+
+.menu-navegacao ul li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.menu-navegacao ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* :hover */
+.menu-navegacao ul li a:hover {
+    color: #ffcc00;
+}
+
+/* Main e Content Layout */
+.conteudo-principal {
+    padding: 40px 20px;
+}
+
+/* Article (Card) com width, max-width, border, border-radius e box-shadow */
+.card-formulario {
+    background-color: #242432;
+    width: 100%;
+    max-width: 650px;
+    /* max-width requisitado */
+    margin: 0 auto;
+    /* margin requisitado */
+    padding: 30px;
+    /* padding requisitado */
+    border: 2px solid #e63946;
+    /* border requisitado */
+    border-radius: 12px;
+    /* border-radius requisitado */
+    box-shadow: 0 8px 24px rgba(230, 57, 70, 0.25);
+    /* box-shadow requisitado */
+}
+
+.card-formulario h2 {
+    margin-bottom: 25px;
+    text-align: center;
+    color: #ffcc00;
+    text-transform: uppercase;
+}
+
+/* Estilização dos elementos do Formulário */
+.campo-grupo {
+    margin-bottom: 18px;
+}
+
+/* Seletor Descendente para labels do formulário */
+.form-cadastro label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.opcao-inline label {
+    display: inline-block;
+    font-weight: normal;
+    margin-right: 15px;
+    color: #d0d0d0;
+}
+
+/* Form Inputs, Select e Textarea */
+.form-cadastro input[type="text"],
+.form-cadastro input[type="email"],
+.form-cadastro input[type="password"],
+.form-cadastro input[type="tel"],
+.form-cadastro input[type="number"],
+.form-cadastro input[type="date"],
+.form-cadastro select,
+.form-cadastro textarea {
+    width: 100%;
+    /* width requisitado */
+    padding: 10px;
+    border: 1px solid #44445c;
+    border-radius: 6px;
+    background-color: #1a1a24;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* Focus state */
+.form-cadastro input:focus,
+.form-cadastro select:focus,
+.form-cadastro textarea:focus {
+    border-color: #ffcc00;
+    outline: none;
+}
+
+/* Botão de Envio com Hover */
+.btn-enviar {
+    width: 100%;
+    padding: 14px;
+    background-color: #e63946;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #b82a36;
+}
+
+/* Footer */
+.rodape-principal {
+    background-color: #121218;
+    color: #8888a0;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    border-top: 1px solid #242432;
+}

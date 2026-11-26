@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 5</title>
+</head>
+
+<body>
+    <script>
+
+        let dia1 = Number(prompt("Km no dia 1 (segunda-feira):"));
+        let dia2 = Number(prompt("Km no dia 2 (terça-feira):"));
+        let dia3 = Number(prompt("Km no dia 3 (quarta-feira):"));
+        let dia4 = Number(prompt("Km no dia 4 (quinta-feira):"));
+        let dia5 = Number(prompt("Km no dia 5 (sexta-feira):"));
+
+        let total = dia1 + dia2 + dia3 + dia4 + dia5;
+
+        let media = total / 5;
+
+        let diasSemTreino = 0;
+
+        if (dia1 === 0) {
+            diasSemTreino++;
+        }
+
+        if (dia2 === 0) {
+            diasSemTreino++;
+        }
+
+        if (dia3 === 0) {
+            diasSemTreino++;
+        }
+
+        if (dia4 === 0) {
+            diasSemTreino++;
+        }
+
+        if (dia5 === 0) {
+            diasSemTreino++;
+        }
+
+        // Exibindo os resultados
+        console.log("Total: " + total + " km");
+        console.log("Média: " + media + " km por dia");
+        console.log("Dias sem treino: " + diasSemTreino);
+
+    </script>
+</body>
+
+</html>

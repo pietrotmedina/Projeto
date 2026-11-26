@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio 4</title>
+</head>
+
+<body>
+    <script>
+
+        let bateria = Number(prompt("Bateria (%):"));
+
+        if (bateria === 100) {
+            console.log("Bateria totalmente carregada.");
+
+        } else if (bateria >= 21 && bateria <= 99) {
+            console.log("Bateria em " + bateria + "%.");
+
+        } else if (bateria >= 1 && bateria <= 20) {
+            console.log("Bateria fraca. Ative o modo de economia de energia.");
+
+        } else if (bateria === 0) {
+            console.log("Bateria esgotada.");
+
+        } else {
+            console.log("Porcentagem inválida.");
+        }
+
+    </script>
+</body>
+
+</html>

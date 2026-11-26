@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 1</title>
+</head>
+
+<body>
+    <script>
+
+        let distancia = Number(prompt("Distância da viagem (km):"));
+        let consumo = Number(prompt("Consumo do carro (km/l):"));
+        let preco = Number(prompt("Preço do litro da gasolina:"));
+        let amigos = Number(prompt("Quantidade de amigos:"));
+
+        let litros = distancia / consumo;
+        let custoTotal = litros * preco;
+        let valorAmigo = custoTotal / amigos;
+
+        console.log("Litros: " + litros);
+        console.log("Custo total: R$ " + custoTotal);
+        console.log("Cada amigo paga: R$ " + valorAmigo);
+
+    </script>
+</body>
+
+</html>

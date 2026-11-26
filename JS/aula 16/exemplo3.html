@@ -1,0 +1,15 @@
+<title>Caixa de supermercado</title>
+
+<meta charset="utf-8" />
+
+<script>
+    let total = 0 // acumulador
+    let preco = Number(prompt("Informe o preço do produto:"))
+
+    while (preco != 0) {
+        total = total + preco // total += preco
+        preco = Number(prompt("Informe o preço do produto ou 0 para finalizar"))
+    }
+    alert(`Total da compra = R$ ${total.toFixed(2)}`)
+
+</script>

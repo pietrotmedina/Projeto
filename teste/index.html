@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acervo HQ - Cadastro de Quadrinhos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Tags HTML Semânticas Requisitadas -->
+    <header class="header-principal">
+        <img src="img/acquadrinhos.jpg" alt="Logo Acervo HQ" class="logo">
+        <h1>Acervo Digital de Quadrinhos</h1>
+        <nav class="menu-navegacao">
+            <ul>
+                <li><a href="#">Catálogo</a></li>
+                <li><a href="#">Editoras</a></li>
+                <li><a href="#">Cadastrar HQ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="conteudo-principal">
+        <section class="secao-formulario">
+            <article class="card-formulario">
+                <h2>Cadastrar Novo Quadrinho no Acervo</h2>
+
+                <!-- Formulário com autocomplete ativado -->
+                <form action="#" method="POST" class="form-cadastro" autocomplete="on">
+                    <!-- Text & Required & Minlength/Maxlength -->
+                    <div class="campo-grupo">
+                        <label for="titulo">Título da HQ:</label>
+                        <input type="text" id="titulo" name="titulo" required minlength="2" maxlength="80"
+                            placeholder="Ex: Homem-Aranha">
+                    </div>
+                    <!-- E-mail & Required-->
+                    <div class="campo-grupo">
+                        <label for="email-colaborador">E-mail do Colaborador/Curador:</label>
+                        <input type="email" name="email-colaborador" id="email-colaborador" required
+                            placeholder="curador@acervohq.com">
+                    </div>
+                    <!-- Password & Minlength/Maxlength -->
+                    <div class="campo-grupo">
+                        <label for="codigo-acesso">Chave/Senha de Autorização:</label>
+                        <input type="password" id="codigo-acesso" name="codigo-acesso" required minlength="8"
+                            maxlength="16" placeholder="Senha do curador">
+                    </div>
+
+                    <!-- Tel -->
+                    <div class="campo-grupo">
+                        <label for="contato-dono">Telefone de Contato do Colecionador:</label>
+                        <input type="tel" id="contato-dono" name="contato-dono" placeholder="(11) 98888-7777">
+                    </div>
+
+                    <!-- Number & Min/Max -->
+                    <div class="campo-grupo">
+                        <label for="edicao">Número da Edição / Volume:</label>
+                        <input type="number" id="edicao" name="edicao" min="1" max="1000" placeholder="Ex: 1">
+                    </div>
+
+                    <!-- Date -->
+                    <div class="campo-grupo">
+                        <label for="data-lancamento">Data de Publicação / Lançamento:</label>
+                        <input type="date" id="data-lancamento" name="data-lancamento">
+                    </div>
+
+                    <!-- Select -->
+                    <div class="campo-grupo">
+                        <label for="editora">Editora:</label>
+                        <select id="editora" name="editora" required>
+                            <option value="">Selecione a Editora...</option>
+                            <option value="marvel">Marvel Comics</option>
+                            <option value="dc">DC Comics</option>
+                            <option value="vertigo">Vertigo / DC Black Label</option>
+                            <option value="image">Image Comics</option>
+                            <option value="panini">Panini Comics</option>
+                            <option value="outra">Outra / Independente</option>
+                        </select>
+                    </div>
+
+                    <!-- Radio -->
+                    <div class="campo-grupo">
+                        <label>Formato de Capa:</label>
+                        <div class="opcao-inline">
+                            <input type="radio" id="capa-dura" name="formato-capa" value="dura">
+                            <label for="capa-dura">Capa Dura</label>
+
+                            <input type="radio" id="capa-cartao" name="formato-capa" value="cartao">
+                            <label for="capa-cartao">Capa Cartão (Brochura)</label>
+                        </div>
+                    </div>
+
+                    <!-- Checkbox -->
+                    <div class="campo-grupo">
+                        <div class="opcao-inline">
+                            <input type="checkbox" id="item-raro" name="item-raro">
+                            <label for="item-raro">Classificar como Item Raro / Edição de Colecionador</label>
+                        </div>
+                    </div>
+
+                    <!-- Textarea -->
+                    <div class="campo-grupo">
+                        <label for="sinopse">Sinopse / Observações do Estado de Conservação:</label>
+                        <textarea id="sinopse" name="sinopse" rows="4" maxlength="300"
+                            placeholder="Descreva brevemente a história ou condições do gibi..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Adicionar ao Acervo</button>
+
+                </form>
+            </article>
+        </section>
+    </main>
+    <footer class="rodape-principal">
+        <p>&copy; 2026 - Acervo HQ. Preservando a história dos quadrinhos.</p>
+    </footer>
+</body>
+
+</html>

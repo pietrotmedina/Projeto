@@ -1,0 +1,16 @@
+<title>Login</title>
+
+<meta charset="utf-8" />
+<script>
+    let email = prompt("Digite seu e-mail...")
+    let senha = prompt("Digite sua senha...")
+
+    const senhaValida = "123456"
+    const emailValido = "anajuuu663@gmail.com"
+    while (senha != senhaValida || email != emailValido) {
+        alert("E-mail ou senha inválidos!")
+        email = prompt("Informe o e-mail novamente...")
+        senha = prompt("Informe sua senha novamente...")
+    }
+    alert("Login realizado com sucesso...")
+</script>
