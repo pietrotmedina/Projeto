@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 2</title>
+</head>
+<body>
+    <!-- Usuário digita o nome e clica em enviar para receber um "oi" -->
+     <input type="text" aria-placeholder="Digite o seu nome..." id="nome" />
+     <button id="botao">Enviar</button>
+     <p id="mensagem"></p>
+
+     <script>
+        const campoNome = document.querySelector("#nome")
+        const botao = document.querySelector("#botao")
+        const mensagem = document.querySelector("#mensagem")
+
+        function cumprimentar() {
+            const nome = campoNome.value //obter o que a pessoa escreveu
+            mensagem.textContent = `Olá, ${nome}!`
+        }
+
+        botao.addEventListener("click", cumprimentar)
+     </script>
+</body>
+</html>

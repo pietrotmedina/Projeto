@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 3</title>
+</head>
+<body>
+    <!-- Placar de um jogo-->
+    <p>Contador: <span id="contador">0</span></p>
+    <button id="remover">Remover</button>
+    <button id="adicionar">Adicionar</button>
+
+    <script>
+        // 1ª etapa - selecionar os eventos
+        const contador = document.querySelector("#contador")
+        const botaoRemover = document.querySelector("#remover")
+        const botaoAdicinar = document.querySelector("#adicionar")
+
+        // 2ª etapa - definir as funções
+        let quantidade = 0
+
+        function adicionar() {
+            quantidade++
+            contador.textContent = quantidade
+        }
+
+        function remover() {
+            if (quantidade >= 1) {
+                quantidade--
+            contador.textContent = quantidade
+            }
+        }
+
+        // 3ª etapa - conectar as funções no evento clique
+        botaoAdicinar.addEventListener("click", adicionar)
+        botaoRemover.addEventListener("click", remover)
+    </script>
+</body>
+</html>
